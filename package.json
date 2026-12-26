@@ -1,0 +1,54 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "snip",
+  "title": "Snip",
+  "description": "Search, preview and paste the shell snippets kept in ~/.config/snippets (same files as the snip terminal picker).",
+  "icon": "icon.png",
+  "author": "bdelonglee",
+  "categories": ["Developer Tools", "Productivity"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "snip",
+      "title": "Search Snippets",
+      "subtitle": "Snip",
+      "description": "Search snippets, preview title, notes and command, then paste or copy.",
+      "mode": "view"
+    },
+    {
+      "name": "new-snippet",
+      "title": "New Snippet",
+      "subtitle": "Snip",
+      "description": "Add a snippet to one of the snippet files.",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "snippetsDir",
+      "type": "directory",
+      "required": false,
+      "title": "Snippets Folder",
+      "description": "Folder holding the snippets_*.md files and snippets.manager.sh. Default: ~/.config/snippets",
+      "default": "~/.config/snippets"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.18.1",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint"
+  }
+}
